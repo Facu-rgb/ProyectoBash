@@ -1,0 +1,22 @@
+<form [formGroup]="nuevoProducto" (ngSubmit)="crearTarjeta()">
+    <div class="container">
+        <h1>nuevo producto</h1>
+        <form>
+            <div class="mb-3">
+                <label for="titulo">titulo</label>
+                <input id="titulo" type="text" class="form-control" formControlName="titulo">
+            </div>
+
+            <div class="mb-3">
+                <label for="descripcion">descripcion</label>
+                <input id="descripcion" type="" class="form-control" formControlName="descripcion">
+            </div>
+
+            <div class="mb-3">
+                <label for="precio">precio</label>
+                <input id="precio" type="number" class="form-control" formArrayName="precio">
+            </div>
+            <button type="submit" class="btn btn-primary w-100" [disabled]="!nuevoProducto.valid">Agregar</button>
+        </form>
+    </div>
+</form>

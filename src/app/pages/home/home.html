@@ -1,0 +1,51 @@
+<div id="carouselExample" class="carousel slide">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://wallpapers.com/images/hd/hotline-miami-1920-x-1080-background-5vd9c4cye654345z.jpg"
+        class="d-block w-100" alt="..." height="450px">
+    </div>
+    <div class="carousel-item">
+      <img src="https://image.api.playstation.com/vulcan/ap/rnd/202206/0719/YScbS4L03wH1ABFZHgvL3NFW.jpg"
+        class="d-block w-100" alt="..." height="450px">
+    </div>
+    <div class="carousel-item">
+      <img
+        src="https://fs-prod-cdn.nintendo-europe.com/media/images/10_share_images/games_15/nintendo_switch_download_software_1/H2x1_NSwitchDS_KatanaZero_image1600w.jpg"
+        class="d-block w-100" alt="..." height="450px">
+    </div>
+
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<h1 id="title">Lo mas vendido</h1>
+<div class="container">
+  <div class="row">
+    <!--
+    *ngfor -> directiva repetitiva para iterar colecciones o arreglos
+    -- funcionalidad similar a misma que repetitiva "for", "foreach"
+    --let i -> definicion de la variable que representa un elemento de la coleccion "infojuego" (permita iterar)
+    -->
+    <div *ngFor="let i of infoJuego" class="col-lg-3 col-md-6 col-sm-12 col-xs-12 mb-4">
+      <div class="card">
+        <!--
+        {{i.propiedad}} -> interpolacion de propiedades
+        -->
+        <img src="{{i.img}}" class="card-img-top juego" alt="{{i.alt}}">
+        <div class="card-body">
+          <h5 class="card-title">{{i.titulo}}</h5>
+          <p class="card-text">{{i.descripcion}}</p>
+          <a href="#" class="btn precio">${{i.precio}}</a>
+          <a href="#" class="btn btn-action">Adquirir</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

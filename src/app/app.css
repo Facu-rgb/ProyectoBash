@@ -1,0 +1,87 @@
+/* Navbar general */
+.navbar {
+  background-color: #f0f5f0;
+  /* Verde clarito de fondo */
+  padding: 10px 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Marca */
+.navbar-brand {
+  color: #4b7f52;
+  /* Verde suave */
+  font-weight: bold;
+  font-size: 1.5em;
+}
+
+.navbar-brand:hover {
+  color: #357a38;
+  /* Verde un poco más oscuro al pasar el mouse */
+}
+
+/* Links normales */
+.nav-link {
+  color: #555;
+  /* Gris medio */
+  margin-right: 10px;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: #4b7f52;
+  /* Verde suave al hover */
+}
+
+.nav-link.active {
+  color: #2f5936;
+  /* Verde más oscuro para el activo */
+  font-weight: bold;
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+  background-color: #ffffff;
+  /* Fondo blanco */
+  border: 1px solid #dcdcdc;
+  /* Borde gris claro */
+}
+
+.dropdown-item {
+  color: #555;
+  /* Gris medio */
+}
+
+.dropdown-item:hover {
+  background-color: #e0f2e9;
+  /* Verde clarito al hover */
+  color: #357a38;
+  /* Verde más oscuro al hover */
+}
+
+/* Botón de búsqueda */
+.btn-outline-light {
+  border-color: #4b7f52;
+  color: #4b7f52;
+  transition: all 0.3s;
+}
+
+.btn-outline-light:hover {
+  background-color: #4b7f52;
+  color: #fff;
+}
+
+/* Input de búsqueda */
+.form-control {
+  border: 1px solid #dcdcdc;
+  border-radius: 4px;
+}
+
+/* Toggler en mobile */
+.navbar-toggler {
+  border-color: #4b7f52;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(75,127,82, 0.7)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/ %3E%3C/svg%3E");
+}
