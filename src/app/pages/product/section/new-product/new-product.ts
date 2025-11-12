@@ -1,8 +1,7 @@
-import { DomElementSchemaRegistry } from '@angular/compiler';
 import { Juego } from '../../../../models/juego';
 import { Component } from '@angular/core';
-import { FormGroup,FormControl,ReactiveFormsModule, Validators } from '@angular/forms';
-
+import { FormGroup, FormControl, ReactiveFormsModule, Validators } from '@angular/forms';
+import { CommonModule } from '@angular/common';
 
 
 /*
@@ -17,7 +16,7 @@ Validators; pide o requiere que un valor exista o sea validado como necesario
 
 @Component({
   selector: 'app-new-product',
-  imports: [ReactiveFormsModule],
+  imports: [ReactiveFormsModule, CommonModule],
   templateUrl: './new-product.html',
   styleUrl: './new-product.css'
 })
@@ -25,19 +24,39 @@ Validators; pide o requiere que un valor exista o sea validado como necesario
 
 export class NewProduct {
   nuevoProducto = new FormGroup({
-  titulo: new FormControl('', Validators.required),
-  descripcion: new FormControl('', Validators.required),
-  precio: new FormControl(null, Validators.required),
-  img: new FormControl('')
-});
-coleccionProductos: Juego[] = []; 
-
-private contadorid = 1;
-
-
-crearTarjeta(){}
+    titulo: new FormControl('', Validators.required),
+    descripcion: new FormControl('', Validators.required),
+    precio: new FormControl(null, Validators.required),
+    img: new FormControl('')
+  });
 
 
 
+  coleccionProductos: Juego[] = [];
+
+  private contadorID = 1;
 
 
+  crearTarjeta() {
+
+    if (this.nuevoProducto.valid) {
+      const nuevaTarjeta: Juego = {
+        id: this.contadorID++,
+
+         
+        titulo: this.nuevoProducto.value.titulo!,
+        descripcion: this.nuevoProducto.value.descripcion!,
+        precio: this.nuevoProducto.value.precio!,
+        img: this.nuevoProducto.value.img!
+      };
+      this.coleccionProductos.push(nuevaTarjeta);
+      
+      console.log("nueva tarjeta creada:", nuevaTarjeta);
+      console.log("coleccion de productos:", this.coleccionProductos);
+
+      alert('Producto creado con exito' + nuevaTarjeta.titulo);
+
+      this.nuevoProducto.reset();
+    }
+  }
+}

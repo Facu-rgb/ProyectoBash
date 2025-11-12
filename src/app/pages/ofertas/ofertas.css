@@ -1,4 +1,76 @@
-.container{
-	display: flex;
-	justify-content: center;
+.ofertas-section {
+  background-color: #f9f9f9;
+  padding-top: 40px;
+  padding-bottom: 60px;
+}
+
+.section-title {
+  color: rgb(40, 40, 40);
+  font-weight: 600;
+  border-bottom: 2px solid #4caf50;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.oferta-card {
+  background-color: white;
+  border: 1px solid #e5e5e5;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.oferta-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+.card-title {
+  color: #333;
+  font-weight: 600;
+}
+
+.card-text {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+.precio-anterior {
+  text-decoration: line-through;
+  color: gray;
+  margin: 0;
+}
+
+.precio-actual {
+  color: #4caf50;
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.btn-action {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-action:hover {
+  background-color: #3a8b3f;
+}
+
+/* Responsividad */
+@media (max-width: 768px) {
+  .card-img-top {
+    height: 180px;
+  }
 }

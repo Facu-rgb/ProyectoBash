@@ -14,36 +14,40 @@ export class Home {
     this.infoJuego = [
       {
         id: 1,
-        titulo: "arc raiders",
-        descripcion: "ARC Raiders es un nuevo juego multijugador de aventura y extracción ambientado en un mortífero planeta Tierra del futuro devastado por una misteriosa amenaza mecánica llamada ARC.",
-        precio: 39.99,
-        img: "../assets/arcRaiders.jpg",
-        alt: "..."
+        titulo: "Pokemon Dash",
+        descripcion:
+          "Acompañá a Pikachu en una serie de emocionantes carreras a través de diferentes terrenos y circuitos. Usando la pantalla táctil.",
+        precio: 49.99,
+        img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9-JPH0nHL9XPLzdv783dH920LBydRSZxWWQ&s",
+        alt: "Arte promocional del videojuego Stellar Frontier con una nave espacial en combate"
       },
       {
         id: 2,
-        titulo: "counter strike 2",
-        descripcion: "Durante las dos últimas décadas, Counter Strike ha proporcionado una experiencia competitiva de primer nivel para los millones de jugadores de todo el mundo que contribuyeron a darle forma. Ahora el próximo capítulo en la historia de CS está a punto de comenzar. Hablamos de Counter‑Strike 2.",
-        precio: 0.00,
-        img: "../assets/cs2.jpg",
-        alt: "..."
+        titulo: "Mario Kart Turbo",
+        descripcion:
+          "Corre a toda velocidad en pistas clásicas y nuevas, usando objetos para adelantar rivales y convertirte en el campeón del circuito.",
+        precio: 29.99,
+        img: "https://uvejuegos.com/img/caratulas/7116/Caja_NDS_MarioKart[1].jpg",
+        alt: "Coche futurista en una pista con luces de neón del juego Neon Drift"
       },
       {
         id: 3,
-        titulo: "battlefield 6",
-        descripcion: "La experiencia bélica definitiva. En una guerra de tanques, cazas y gigantescos arsenales de combate, el arma más mortífera es tu patrulla.",
-        precio: 69.99,
-        img: "../assets/bt6.jpg",
-        alt: "..."
+        titulo: "Chrono Trigger Remaster",
+        descripcion:
+          "Viajá en el tiempo con Crono y sus amigos para salvar el futuro en este legendario RPG con combates por turnos y una historia inolvidable.",
+        precio: 59.99,
+        img: "https://m.media-amazon.com/images/I/71u16EWvXoL._SL1117_.jpg",
+        alt: "Personaje con una espada brillante controlando el tiempo en ChronoForge"
       },
       {
         id: 4,
-        titulo: "dispatch",
-        descripcion: "Dispatch es una comedia de oficina sobre superhéroes donde las decisiones importan. Gestiona un equipo de héroes inadaptados y decide quién enviar a las emergencias por la ciudad todo mientras equilibras la política de oficina, las relaciones personales y tu propia misión de...",
-        precio: 14.99,
-        img: "../assets/dispatch.webp",
-        alt: "..."
+        titulo: "Echoes of Ruin",
+        descripcion:
+          "Compite con los personajes más icónicos de Nintendo y SEGA en divertidos eventos deportivos llenos de acción y desafío.",
+        precio: 34.99,
+        img: "https://uvejuegos.com/img/caratulas/34018/marioson76ic%20copia.jpg",
+        alt: "Paisaje postapocalíptico con ruinas y neones del juego Echoes of Ruin"
       }
-    ]
+    ];
   }
 }
