@@ -1,68 +1,218 @@
-<!--
-lg - larger
-tamaño de pantalla mas grnade -> PC; televisor
+<div class="seccion-productos">
+  <!-- EQUIPAMIENTO GAMER -->
+  <section class="categoria-section">
+    <h2 class="categoria-titulo">Equipamiento Gamer</h2>
 
-md - media
-tamaño de patalla mediano -> tablet
+    <!-- Carrusel Equipamiento -->
+    <div id="carouselEquipamiento" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div
+          class="carousel-item"
+          *ngFor="let item of equipamiento; let i = index"
+          [class.active]="i === 0"
+        >
+          <img [src]="item.img" [alt]="item.alt" class="d-block w-100 carousel-img" />
+          <div class="carousel-caption">
+            <h5 class="carousel-text">{{ item.titulo }}</h5>
+          </div>
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselEquipamiento"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselEquipamiento"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
 
-sm - small
-tamaño de pantalla pequeño -> celular
-
-xs - extra small
-tamaño de pantalla extra pequeño -> celular muy pequeño
-
-mb - margin bottom
--->
-<div class="container">
-  <div class="row">
-    <!--
-    *ngfor -> directiva repetitiva para iterar colecciones o arreglos
-    -- funcionalidad similar a misma que repetitiva "for", "foreach"
-    --let i -> definicion de la variable que representa un elemento de la coleccion "infojuego" (permita iterar)
-    -->
-    <div *ngFor="let i of infojuego" class="col-lg-3 col-md-6 col-sm-12 col-xs-12 mb-4">
-      <div class="card">
-        <!--
-        {{i.propiedad}} -> interpolacion de propiedades
-        -->
-        <img src="{{i.img}}" class="card-img-top juego" alt="{{i.alt}}">
-        <div class="card-body">
-          <h5 class="card-title">{{i.titulo}}</h5>
-          <p class="card-text">{{i.descripcion}}</p>
-          <a class="btn precio">{{i.precio}}</a>
-          <a href="#" class="btn btn-action">Adquirir</a>
-          <br>
-
-          <!-- Button trigger modal -->
-           <!--enviamos por parametro del evento "click" a un elemento seleccionado a la coleccion-->
-          <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#verMas" (click)="verMas(i)">
-            Ver Más
-          </button>
-
+    <!-- 3 primeros productos -->
+    <div class="row mt-4 justify-content-center">
+      <div
+        class="col-md-3 mb-4"
+        *ngFor="let prod of equipamiento | slice:0:3"
+      >
+        <div class="card producto-card h-100">
+          <img [src]="prod.img" class="card-img-top producto-img" [alt]="prod.alt" />
+          <div class="card-body text-center">
+            <h5 class="card-title">{{ prod.titulo }}</h5>
+            <p class="card-text text-truncate">{{ prod.descripcion }}</p>
+          </div>
+          <div class="card-footer text-center">
+            <p class="precio">${{ prod.precio }}</p>
+            <button
+              type="button"
+              class="btn btn-primary btn-vermas"
+              data-bs-toggle="modal"
+              data-bs-target="#verMasModal"
+              (click)="verMas(prod)"
+            >
+              Ver más
+            </button>
+          </div>
         </div>
       </div>
     </div>
-  </div>
+  </section>
+
+  <!-- CONSOLAS -->
+  <section class="categoria-section">
+    <h2 class="categoria-titulo">Consolas</h2>
+
+    <div id="carouselConsolas" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div
+          class="carousel-item"
+          *ngFor="let item of consolas; let i = index"
+          [class.active]="i === 0"
+        >
+          <img [src]="item.img" [alt]="item.alt" class="d-block w-100 carousel-img" />
+          <div class="carousel-caption">
+            <h5 class="carousel-text">{{ item.titulo }}</h5>
+          </div>
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselConsolas"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselConsolas"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+
+    <div class="row mt-4 justify-content-center">
+      <div class="col-md-3 mb-4" *ngFor="let prod of consolas | slice:0:3">
+        <div class="card producto-card h-100">
+          <img [src]="prod.img" class="card-img-top producto-img" [alt]="prod.alt" />
+          <div class="card-body text-center">
+            <h5 class="card-title">{{ prod.titulo }}</h5>
+            <p class="card-text text-truncate">{{ prod.descripcion }}</p>
+          </div>
+          <div class="card-footer text-center">
+            <p class="precio">${{ prod.precio }}</p>
+            <button
+              type="button"
+              class="btn btn-primary btn-vermas"
+              data-bs-toggle="modal"
+              data-bs-target="#verMasModal"
+              (click)="verMas(prod)"
+            >
+              Ver más
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACCESORIOS -->
+  <section class="categoria-section">
+    <h2 class="categoria-titulo">Accesorios</h2>
+
+    <div id="carouselAccesorios" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div
+          class="carousel-item"
+          *ngFor="let item of accesorios; let i = index"
+          [class.active]="i === 0"
+        >
+          <img [src]="item.img" [alt]="item.alt" class="d-block w-100 carousel-img" />
+          <div class="carousel-caption">
+            <h5 class="carousel-text">{{ item.titulo }}</h5>
+          </div>
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselAccesorios"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselAccesorios"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+
+    <div class="row mt-4 justify-content-center">
+      <div class="col-md-3 mb-4" *ngFor="let prod of accesorios | slice:0:3">
+        <div class="card producto-card h-100">
+          <img [src]="prod.img" class="card-img-top producto-img" [alt]="prod.alt" />
+          <div class="card-body text-center">
+            <h5 class="card-title">{{ prod.titulo }}</h5>
+            <p class="card-text text-truncate">{{ prod.descripcion }}</p>
+          </div>
+          <div class="card-footer text-center">
+            <p class="precio">${{ prod.precio }}</p>
+            <button
+              type="button"
+              class="btn btn-primary btn-vermas"
+              data-bs-toggle="modal"
+              data-bs-target="#verMasModal"
+              (click)="verMas(prod)"
+            >
+              Ver más
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 </div>
 
-<!-- Modal BIDIRECCIONAL-->
-<div class="modal fade" id="verMas" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-  <div class="modal-dialog">
+<!-- Modal Ver Más -->
+<div
+  class="modal fade"
+  id="verMasModal"
+  tabindex="-1"
+  aria-labelledby="verMasModalLabel"
+  aria-hidden="true"
+>
+  <div class="modal-dialog modal-lg modal-dialog-centered">
     <div class="modal-content">
       <div class="modal-header">
-        <!--"?" admite propiedades de la variable-->
-        <h1 class="modal-title fs-5" id="exampleModalLabel">{{productoSeleccionado?.titulo}}</h1>
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        <h5 class="modal-title">{{ productoSeleccionado?.titulo }}</h5>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="modal"
+          aria-label="Close"
+          (click)="cerrarModal()"
+        ></button>
       </div>
-      <div class="modal-body">
-        <img src="{{productoSeleccionado?.img}}" alt="productoSeleccionado?.alt">
-      </div>
-      <div class="modal-body">
-        <p>{{productoSeleccionado?.descripcion}}</p>
-      </div>
-      <div class="modal-footer">
-        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Cerrar</button>
-
+      <div class="modal-body text-center">
+        <img
+          [src]="productoSeleccionado?.img"
+          [alt]="productoSeleccionado?.alt"
+          class="modal-img mb-3"
+        />
+        <p>{{ productoSeleccionado?.descripcion }}</p>
+        <p class="precio-modal">Precio: ${{ productoSeleccionado?.precio }}</p>
       </div>
     </div>
   </div>

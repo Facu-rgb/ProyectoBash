@@ -1,72 +1,111 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <title>Proyecto</title>
   <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
+
   <style>
-    /* Estilos para el footer */
+    /* ===== CONTENEDOR PRINCIPAL DEL FOOTER ===== */
     footer {
-      background-color: #f0f5f0; /* Verde muy clarito de fondo */
-      color: #333; /* Gris oscuro para el texto */
+      background-color: #f0f5f0;
+      /* Fondo verde muy claro para diferenciar el footer del resto */
+      color: #333;
+      /* Color base del texto */
       padding: 20px 0;
+      /* Espaciado vertical */
       text-align: center;
+      /* Centrado del contenido */
       font-family: Arial, sans-serif;
     }
 
+    /* ===== TARJETA INTERNA QUE ORGANIZA EL CONTENIDO ===== */
     footer .card {
-      background-color: #ffffff; /* Blanco para la tarjeta */
-      border: 1px solid #dcdcdc; /* Gris claro para borde */
+      background-color: #ffffff;
+      /* Fondo blanco para contraste */
+      border: 1px solid #dcdcdc;
+      /* Borde gris claro */
       border-radius: 8px;
+      /* Bordes redondeados */
       max-width: 600px;
+      /* Limita el ancho para que no se vea demasiado grande */
       margin: 0 auto;
+      /* Centrado horizontal */
       padding: 15px;
     }
 
+    /* ===== PARTE SUPERIOR DEL FOOTER (DECORATIVA) ===== */
     footer .card-header {
-      background-color: #e0f2e9; /* Verde clarito en el header */
+      background-color: #e0f2e9;
+      /* Verde suave para separar visualmente */
       padding: 10px;
       border-bottom: 1px solid #dcdcdc;
       border-radius: 8px 8px 0 0;
+      /* Solo esquinas superiores redondeadas */
     }
 
+    /* ===== CUERPO DONDE VA EL TEXTO PRINCIPAL ===== */
     footer .card-body {
-      color: #555; /* Gris medio para el texto */
+      color: #555;
+      /* Texto gris medio */
       padding: 10px;
     }
 
+    /* ===== TEXTO DE DERECHOS RESERVADOS ===== */
     footer .blockquote {
       margin: 0;
       font-style: italic;
-      color: #4b7f52; /* Verde suave para el bloque de cita */
+      /* Estilo de cita */
+      color: #4b7f52;
+      /* Verde sutil */
     }
 
+    /* ===== SUBTEXTO: NOMBRE DEL PROYECTO / CURSO ===== */
     footer .blockquote-footer {
       margin-top: 5px;
-      color: #777; /* Gris claro para el footer de la cita */
+      color: #777;
+      /* Gris claro */
       font-size: 0.9em;
+      /* Un poco más pequeño */
     }
   </style>
 </head>
+
 <body>
+  <!-- Punto donde Angular carga toda la app -->
   <app-root></app-root>
 </body>
+
+<!-- ===== FOOTER FIJO AL FINAL DE LA PÁGINA ===== -->
 <footer>
+
+  <!-- Tarjeta que contiene todo el contenido del footer -->
   <div class="card footer">
-  <div class="card-header">
+
+    <!-- Cabecera decorativa (puede usarse para colocar un título si se quiere) -->
+    <div class="card-header"></div>
+
+    <!-- Contenido principal del footer -->
+    <div class="card-body">
+      <figure>
+
+        <!-- Texto legal del sitio -->
+        <blockquote class="blockquote">
+          <p class="copy">&copy;2025 todos los derechos reservados</p>
+        </blockquote>
+
+        <!-- Info adicional del proyecto -->
+        <figcaption class="blockquote-footer">
+          Proyecto Web <cite>5to 3ra</cite>
+        </figcaption>
+
+      </figure>
+    </div>
+
   </div>
-  <div class="card-body">
-    <figure>
-      <blockquote class="blockquote">
-        <p class="copy">&copy;2025 todos los derechos reservados</p>
-      </blockquote>
-      <figcaption class="blockquote-footer">
-        Proyecto Web<cite title="Source Title"> 5to 3ra</cite>
-      </figcaption>
-    </figure>
-  </div>
-</div>
 </footer>
+
 </html>

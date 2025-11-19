@@ -1,35 +1,121 @@
-.btn-action{
-	color: #f8b460;
-}
-.btn-action:hover{
-	background-color: crimson;
-}
-#title{
-	text-align: center;
-	margin: 1px;
-	color: white;
-}
-.container{
-	display: flex;
-	justify-content: center;
-}
-img{
-	/*ajusta el contenido y mantiene la calidad de las imagenes*/
-	object-fit: cover;
-}
-@media (min-width: 751px){
-	#title{
-		color: rgb(255, 255, 255);
-	}
+/* ===== SECCIONES ===== */
+.categoria-section {
+  margin-bottom: 60px;
+  text-align: center;
 }
 
-@media (max-width: 750px){
-	#title{
-		color: rgb(116, 116, 116);
-	}
+.categoria-titulo {
+  color: #333;
+  font-weight: 700;
+  font-size: 2rem;
+  border-bottom: 3px solid #4caf50;
+  display: inline-block;
+  padding-bottom: 8px;
+  margin-bottom: 25px;
 }
-.precio{
-background-color: rgb(7, 166, 240);
-color: white;
+
+/* ===== CAROUSEL ===== */
+.carousel {
+  margin: 0 auto;
+  width: 90%;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #ffffff; /* 👈 Fondo blanco detrás de las imágenes */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.carousel-img {
+  height: 450px;
+  object-fit: contain; /* 👈 Muestra todo el producto sin cortar */
+  width: 100%;
+  background-color: #ffffff; /* 👈 Fondo blanco para evitar manchas JPG */
+}
+
+.carousel-text {
+  background-color: rgba(255, 255, 255, 0.8);
+  color: #333;
+  padding: 8px 15px;
+  border-radius: 8px;
+  display: inline-block;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* ===== CARDS ===== */
+.producto-card {
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #fff; /* 👈 Fondo blanco de la card */
+  border: 1px solid #e0e0e0;
+}
+
+.producto-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.producto-img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  background-color: #ffffff; /* 👈 Fondo blanco uniforme */
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  padding: 10px; /* 👈 Pequeño espacio para que el producto respire */
+}
+
+.card-body {
+  flex-grow: 1;
+  background-color: #fff;
+}
+
+.precio {
+  color: #4caf50;
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.btn-vermas {
+  background-color: #4caf50;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 14px;
+}
+
+.btn-vermas:hover {
+  background-color: #3a8b3f;
+}
+
+/* ===== MODAL ===== */
+.modal-content {
+  background-color: #fff;
+}
+
+.modal-img {
+  width: 100%;
+  height: 350px;
+  object-fit: contain;
+  background-color: #ffffff; /* 👈 Fondo blanco para las imágenes grandes */
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.precio-modal {
+  color: #4caf50;
+  font-weight: bold;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .carousel-img {
+    height: 280px;
+  }
+  .categoria-titulo {
+    font-size: 1.6rem;
+  }
 }
 

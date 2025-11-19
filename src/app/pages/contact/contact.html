@@ -1,31 +1,58 @@
 <section id="contact" class="contact-section py-5">
+  <!-- Sección de contacto identificada por id="contact" para poder navegar hacia ella -->
+
   <div class="container">
+    <!-- Contenedor Bootstrap para centrar y limitar el ancho -->
+
     <h2 class="section-title text-center mb-4">Contáctanos</h2>
+    <!-- Título principal de la sección, centrado -->
+
     <p class="text-center mb-5">
-      ¿Tenés dudas, sugerencias o querés colaborar con nosotros? 
+      ¿Tenés dudas, sugerencias o querés colaborar con nosotros?
       Completá el formulario y te responderemos a la brevedad.
     </p>
+    <!-- Texto introductorio de la sección -->
 
     <div class="row justify-content-center">
+      <!-- Fila que centra el formulario horizontalmente -->
+
       <div class="col-lg-8">
+        <!-- Columna que controla el ancho máximo del formulario (Bootstrap lg = 8/12 del ancho) -->
+
         <form>
+          <!-- Inicio del formulario -->
+
           <div class="mb-3">
+            <!-- Espacio inferior entre campos -->
             <label for="nombre" class="form-label">Nombre</label>
+            <!-- Etiqueta del campo -->
             <input type="text" class="form-control" id="nombre" placeholder="Tu nombre">
+            <!-- Campo de texto con estilo de Bootstrap -->
           </div>
+
           <div class="mb-3">
             <label for="email" class="form-label">Correo electrónico</label>
             <input type="email" class="form-control" id="email" placeholder="ejemplo@email.com">
+            <!-- Input tipo email que valida formato automáticamente -->
           </div>
+
           <div class="mb-3">
             <label for="mensaje" class="form-label">Mensaje</label>
             <textarea class="form-control" id="mensaje" rows="5" placeholder="Escribí tu mensaje..."></textarea>
+            <!-- Área de texto para el mensaje -->
           </div>
+
           <div class="text-center">
+            <!-- Centra el botón de enviar -->
             <button type="submit" class="btn btn-action px-4 py-2">Enviar</button>
+            <!-- Botón personalizado con padding extra -->
           </div>
+
         </form>
+        <!-- Fin del formulario -->
+
       </div>
     </div>
+
   </div>
 </section>

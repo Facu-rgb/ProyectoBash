@@ -3,14 +3,16 @@ import { Juego } from '../../models/juego';
 import { CommonModule } from '@angular/common';
 
 @Component({
-  selector: 'app-home',
-  imports: [CommonModule],
-  templateUrl: './home.html',
-  styleUrl: './home.css'
+  selector: 'app-home',           // Nombre del componente para usarlo en HTML
+  imports: [CommonModule],        // Importa el módulo necesario para *ngFor y directivas comunes
+  templateUrl: './home.html',     // Archivo HTML asociado
+  styleUrl: './home.css'          // Archivo CSS del componente
 })
 export class Home {
-  public infoJuego: Juego[];
+  public infoJuego: Juego[];       // Arreglo que almacenará todos los productos a mostrar
+
   constructor() {
+    // Se inicializan los juegos que se usarán en el *ngFor
     this.infoJuego = [
       {
         id: 1,

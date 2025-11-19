@@ -1,0 +1,22 @@
+<!-- TÍTULO DE LA SECCIÓN -->
+<h2 class="categoria-titulo">Accesorios</h2>
+
+<!-- CONTENEDOR DE CARDS -->
+<div class="cards-container">
+  
+  <!-- *ngFor recorre la lista accesorios del TS -->
+  <div class="card" *ngFor="let item of accesorios">
+
+    <!-- Imagen con fondo blanco -->
+    <div class="img-box">
+      <img [src]="item.img" [alt]="item.alt">
+    </div>
+
+    <!-- Info del producto -->
+    <h3>{{ item.titulo }}</h3>
+    <p>{{ item.descripcion }}</p>
+
+    <span class="precio">${{ item.precio }}</span>
+  </div>
+
+</div>

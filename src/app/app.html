@@ -1,54 +1,82 @@
+<!-- Barra de navegación principal, usa clases de Bootstrap para hacerlo responsive -->
 <nav class="navbar navbar-expand-lg">
-  <div class="container-fluid">
+  <div class="container-fluid"> <!-- Contenedor que ocupa todo el ancho -->
+
+    <!-- Logo de la tienda (actualmente sin imagen cargada) -->
     <img src="" alt="" height="55px" href="#">
+
+    <!-- Título o marca del sitio -->
     <a class="navbar-brand" href="#">RetroJuegos</a>
+
+    <!-- Botón hamburguesa que aparece en pantallas pequeñas -->
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
       aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
+      <span class="navbar-toggler-icon"></span> <!-- Icono del botón -->
     </button>
+
+    <!-- Contenedor que se colapsa en pantallas pequeñas (los links del menú) -->
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+      <!-- Lista de enlaces de navegación a las diferentes secciones -->
       <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+        <!-- Link a inicio -->
         <li class="nav-item">
           <a class="nav-link active" aria-current="page" href="#">Inicio</a>
         </li>
+
+        <!-- Link a la página de "Quienes somos" -->
         <li class="nav-item">
           <a class="nav-link" href="about">Quienes somos</a>
         </li>
+
+        <!-- Link a formulario de contacto -->
         <li class="nav-item">
           <a class="nav-link" href="contact">Contactanos</a>
         </li>
+
+        <!-- Link a sección con ofertas -->
         <li>
           <a class="nav-link" href="ofertas">Revajas Retro</a>
         </li>
+
+        <!-- Dropdown de productos (submenu) -->
         <li class="nav-item dropdown">
+
+          <!-- Botón que abre el dropdown -->
           <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Products
+            Productos
           </a>
+
+          <!-- Ítems del dropdown -->
           <ul class="dropdown-menu">
+            <!-- Acceso a todos los productos -->
             <li><a class="dropdown-item" href="product"><strong>Todos los productos</strong></a></li>
-            <li><a class="dropdown-item" href="e-sport">E-Sport</a></li>
-            <li><a class="dropdown-item" href="hack-n-slash">Hack n slash</a></li>
-            <li><a class="dropdown-item" href="indie">Indie</a></li>
-            <li><a class="dropdown-item" href="shoter">Shoter</a></li>
-            <li><a class="dropdown-item" href="simulator">Simulator</a></li>
-            <li><a class="dropdown-item" href="terror">Terror</a></li>
-            <li><a class="dropdown-item" href="roguelike">Roguelike</a></li>
-            <li><a class="dropdown-item" href="survival">Survival</a></li>
+
+            <!-- Categoría Equipamiento Gamer -->
+            <li><a class="dropdown-item" href="e-sport">Equipamiento Gamer</a></li>
+
+            <!-- Categoría Consolas -->
+            <li><a class="dropdown-item" href="hack-n-slash">Consolas</a></li>
+
+            <!-- Categoría Accesorios -->
+            <li><a class="dropdown-item" href="hack-n-slash">Accesorios</a></li>
           </ul>
         </li>
+
+        <!-- Link a sección de noticias -->
         <li class="nav-item">
           <a class="nav-link" href="noticias">Noticias</a>
         </li>
+
+        <!-- Link al formulario para agregar productos -->
         <li>
           <a class="nav-link" href="new-products">formulario</a>
         </li>
       </ul>
-      <form class="d-flex" role="search">
-        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
-        <button class="btn btn-outline-light" type="submit">Search</button>
-      </form>
     </div>
   </div>
 </nav>
 
+<!-- Aquí Angular carga el componente correspondiente según la ruta actual -->
 <router-outlet></router-outlet>

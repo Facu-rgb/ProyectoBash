@@ -1,24 +1,27 @@
-<form [formGroup]="nuevoProducto" (ngSubmit)="crearTarjeta()">
-    <div class="container">
-        <h1>nuevo producto</h1>
-            <div class="mb-3">
-                <label for="titulo">titulo</label>
-                <input id="titulo" type="text" class="form-control" formControlName="titulo">
-            </div>
+<div class="container">
+<h1>nuevo producto</h1>
+<!--insertamos directiva formgroup en etiqueta 'form' para crear y vincular un formulario reactivo-->
+<form [formGroup]="nuevoProducto" (ngSubmit)="crearProducto()">
+<div class="mb-3">
+<label for="titulo">titulo</label>
+<input id="titulo" type="text" class="form-control" formControlName="titulo">
+</div>
 
-            <div class="mb-3">
-                <label for="descripcion">descripcion</label>
-                <input id="descripcion" type="" class="form-control" formControlName="descripcion">
-            </div>
+<div class="mb-3">
+<label for="descripcion">descripcion</label>
+<input id="descripcion" type="" class="form-control" formControlName="descripcion">
+</div>
 
-            <div class="mb-3">
-                <label for="precio">precio</label>
-                <input id="precio" type="number" class="form-control" formControlName="precio">
-            </div>
-            <button type="submit" class="btn btn-primary w-100" [disabled]="!nuevoProducto.valid">Agregar</button>
-    </div>
+<div class="mb-3">
+<label for="precio">precio</label>
+<input id="precio" type="number" class="form-control" formControlName="precio">
+</div>
+<!--EL BOTON SE VA A DESHABILITAR CUANDO EL FORMULARIO "nuevoProducto" no sea valido ("!") -->
+<button type="submit" class="btn btn-primary w-100" [disabled]="!nuevoProducto.valid">Agregar</button>
 </form>
 
-<ul class="list-group" *ngFor="let tarjeta of coleccionProductos">
-    <li class="list-group-item">{{tarjeta.titulo}} - {{tarjeta.precio}}</li>
+<ul class="list-group" *ngFor="let juego of coleccionProductos">
+  <li class="list-group-item">titulo: {{juego.titulo}} <br>descripcion: {{juego.descripcion}} <br>precio: {{juego.precio}} USD </li>
 </ul>
+
+</div>

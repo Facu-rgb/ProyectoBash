@@ -1,45 +1,55 @@
+/* Título principal */
 #title {
   text-align: center;
   margin: 20px 0;
-  color: white;
+  color: #2a2a2a; /* gris oscuro elegante */
 }
 
+/* Contenedor general de noticias */
 .noticias-container {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
 }
 
+/* Tarjetas */
 .noticia-card {
-  border: none;
-  background-color: #1e1e1e;
+  border: 1px solid #e6e6e6; /* borde gris claro */
+  background-color: #ffffff; /* fondo blanco */
   transition: transform 0.2s ease, box-shadow 0.3s ease;
   border-radius: 12px;
   overflow: hidden;
 }
 
+/* Hover con sombra verde suave */
 .noticia-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 4px 15px rgba(0, 255, 0, 0.25);
+  box-shadow: 0 4px 15px rgba(50, 200, 120, 0.25); /* sombra verde clarita */
 }
 
+/* Imagen de la noticia */
 .noticia-img {
   width: 100%;
   height: 220px;
   object-fit: cover;
+  background-color: #ffffff; /* fondo blanco por si la imagen es JPG */
 }
 
+/* Cuerpo de la tarjeta */
 .card-body {
   padding: 15px;
-  color: white;
+  color: #333; /* gris casi negro para legibilidad */
 }
 
+/* Títulos de las tarjetas */
 .card-title {
   font-size: 1.2rem;
-  color: #2ecc71; /* verde detalle */
+  color: #39b56a; /* verde clarito consistente con tu estilo */
+  font-weight: 600;
 }
 
+/* Texto de descripción */
 .card-text {
   font-size: 0.95rem;
-  color: #dcdcdc;
+  color: #555; /* gris medio */
 }

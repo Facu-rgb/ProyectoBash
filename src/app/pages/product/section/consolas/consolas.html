@@ -1,0 +1,18 @@
+<h2 class="categoria-titulo">Consolas</h2>
+
+<div class="cards-container">
+
+  <!-- Genera las cards de la lista consolas -->
+  <div class="card" *ngFor="let item of consolas">
+
+    <div class="img-box">
+      <img [src]="item.img" [alt]="item.alt">
+    </div>
+
+    <h3>{{ item.titulo }}</h3>
+    <p>{{ item.descripcion }}</p>
+    <span class="precio">${{ item.precio }}</span>
+
+  </div>
+
+</div>
